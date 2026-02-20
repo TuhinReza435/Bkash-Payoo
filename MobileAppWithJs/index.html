@@ -1,4 +1,5 @@
 <!doctype html>
+
 <html>
   <head>
     <meta charset="UTF-8" />
@@ -14,10 +15,49 @@
       type="text/css"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="ShortCut icon" href="./assets/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="" />
+    <title>Payoo | Login</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
-    
-    <script src="./1.js"></script>
+  <style>
+    * {
+      font-family: "Outfit", sans-serif;
+    }
+  </style>
+  <body class="min-h-screen max-w-md bg-base-200 mx-auto">
+    <div class="logo w-[200px] mx-auto pt-42">
+      <img src="./assets/Logo-full.png" alt="" />
+    </div>
+
+    <div class="form pt-10" >
+      <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow mx-auto rounded-2xl">
+        <div class="card-body">
+          <fieldset class="fieldset">
+            <label class="label font-bold text-neutral">Mobile Number</label>
+            <input id="input-number" maxlength="11" minlength="11" type="text" class="input rounded-full bg-base-200" placeholder="Enter your number" /><br>
+            <label class="label font-bold text-neutral">4 Digit Pin</label>
+            <input id="password" maxlength="4" minlength="4" type="password" class="input rounded-full bg-base-200" placeholder="Enter 4 Digit Pin" />
+            
+            <button  id="login-btn" class="btn btn-primary rounded-full font-bold mt-4">Login</button>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script/login.js"></script>
   </body>
 </html>
